@@ -3,7 +3,7 @@
 ## Introduction
 Hello! I'm Mino Randrianarivo, a DevOps and Platform Engineer with 8+ years of software development in Python. At AM Web Solutions since 2022, I build and run platforms on Kubernetes, AWS and Azure, covering 9 environments and 20+ services for around 8 customers, and I have been placed at Kapela since 2025.
 
-I also lead AI adoption and governance at AM Web Solutions, and use AI coding agents under human review in daily operations. I work in French, English and Malagasy with teams in Mauritius, France, Martinique, Vietnam and Madagascar.
+I also lead AI governance and the rollout of the company's AI platform at AM Web Solutions, and use AI coding agents under human review in daily operations. I work in French, English and Malagasy with teams in Mauritius, France, Martinique, Vietnam and Madagascar.
 
 ## Skills and Technologies
 - **Containers & Orchestration**: Kubernetes, AKS, GKE, Helm, Argo CD, Gateway API, Docker, Docker Compose
@@ -22,7 +22,7 @@ I also lead AI adoption and governance at AM Web Solutions, and use AI coding ag
 - **Kubernetes & GitOps**: Manage Kubernetes clusters on Azure AKS with Helm and Argo CD, and set up GitOps for a platform of 13+ microservices with Azure-managed Argo CD, workload identities and Key Vault from QA to production.
 - **CI/CD Optimization**: Cut pipeline times from about 25 to 3 minutes, and from 11 to 2.5 minutes on other projects, by optimizing Dockerfiles and GitLab CI/CD caching. Set up tag-based releases with GitHub Actions for an e-commerce site: 30 of 32 production deploys succeeded, about 54 s each.
 - **AWS Cost Optimization**: Co-designed the move from dedicated EC2 instances to Step Functions, Lambda, S3 and SQS with Terraform, cutting costs by 30% and making processing up to 2x faster.
-- **AI Adoption & Governance**: Took the company from GitHub Copilot in 2022 to AI coding agents today. Administer the company's AI platform, and wrote a tool-agnostic AI usage charter (data classification, human sign-off, per-team rules) on the CEO's mandate.
+- **AI Adoption & Governance**: Adopted AI coding tools early on my own, from GitHub Copilot in 2022 to AI coding agents today. Administer the AI platform the CEO chose to roll out company-wide, and am drafting a tool-agnostic AI usage charter (data classification, human sign-off, per-team rules) on the CEO's mandate.
 - **AI Agents in Operations**: Use AI coding agents under human review, with repository rules that keep production changes in human hands, for architecture documents, runbooks and CVE response.
 - **DevOps Roadmap**: Proposed a DevOps roadmap aligned with ISO 9001 and 27001 (change control, ticketing, delivery metrics, monitoring and security).
 - **APIs & Data**: Design, test and deploy APIs with Python, FastAPI and PostgreSQL, and manage customer data pipelines on Azure SQL, MSSQL, Oracle and Pentaho.
